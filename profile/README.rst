@@ -6,7 +6,9 @@ Welcome to the SysProI organization!
 This organization has these repositories:
 
 - **.github** - The organization profile.
+	`Click Here <https://github.com/sysproi/.github>`_
 - **sysproi-project** -- The main repository.
+	`Click Here <https://github.com/sysproi/sysproi-project>`_
 
 Getting in touch
 ----------------
