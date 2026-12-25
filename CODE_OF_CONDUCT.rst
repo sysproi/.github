@@ -115,18 +115,43 @@ report text together with a unique hash as confirmation.
 
 If you have submitted the same report to multiple reportees, you should
 then notify the remaining reportees that the matter has been picked up
-by one reportee. Do **not** disclose the contact address of the handling
-reportee to the other reportees.
+by one reportee, by sending them a **stop** message carrying that hash.
+Do **not** disclose the contact address of the handling reportee to the
+other reportees.
 
-From this point, the handling reportee will either forward the case to
-a VI for voting, or close it with a stated reason.
+The handling reportee will either forward the case to a VI for voting,
+or close it with a stated reason.
 
 After closure, it can be resubmitted to different reporters, but the
 reason for the previous closure and new evidence must be attached to
 prevent unlimited retries.
 
-Reportee should resolve or close this issue within 32 hours,
+A reportee should resolve or close a case within **32 hours**,
 otherwise the community may replace or downgrade this position at any time.
+
+Reporting flow
+~~~~~~~~~~~~~~
+
+The end-to-end flow of a report is fixed as follows:
+
+1. **Submit** -- The reporter sends the report to one or more reportees.
+2. **Acknowledge & stop** -- One reportee returns the report text with a
+   unique hash; the reporter sends a **stop** carrying that hash to the
+   other reportees already contacted.
+3. **Request a vote** -- The reporter presents the **hash + report text**
+   to a VI to request that a vote be opened.
+4. **Verify** -- The VI asks the handling reportee whether the hash and
+   content are valid. A vote **MUST NOT** be opened on an unverified or
+   forged hash.
+5. **Vote** -- Once verified, the VI opens the vote on the GitHub Project.
+   The result is tallied as "assent : veto : abstain" and the passing
+   threshold follows the graded disposal defined in
+   `GOVERNANCE.rst <./GOVERNANCE.rst>`_.
+6. **Archive** -- The result is written to
+   ``governances/changes/<hash>.rst`` and made public, regardless of
+   whether the motion passed.
+
+Every step is archived with a signature. No step may be silently skipped.
 
 Reporting abuse of authority
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -165,7 +190,7 @@ pending the involvement of multiple parties, and arbitration opinions
 carry no binding force.
 
 Every action, whether successful or not, MUST be archived with a
-signature under ``changes/`` and made public. See
+signature under ``governances/changes/`` and made public. See
 `GOVERNANCE.rst <./GOVERNANCE.rst>`_.
 
 Ranges
@@ -175,5 +200,5 @@ This code of conduct applies to **all** spaces within the community,
 as well as to individuals formally representing the community in
 public or other settings. Representative behaviors of the community
 include but are **not limited** to: using official email addresses;
-Publish content through official social media accounts; Attend
+publishing content through official social media accounts; attending
 online or offline events as a designated representative.
