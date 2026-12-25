@@ -14,8 +14,8 @@ It includes:
 Links
 -----
 
-- **profile** -- `click here <https://sysproi/.github/profile>`_
-- **Code of Conduct** -- `click here <https://sysproi/.github/CODE_OF_CONDUCT.rst>`_
-- **monorepository project template** -- `click here <https://sysproi/.github/mpt>`_
-- **governance** -- `click here <https://sysproi/.github/GOVERNANCE.rst>`_
-- **governance data** -- `click here <https://sysproi/.github/governances>`_
+- **profile** -- `<https://sysproi/.github/profile>`_
+- **Code of Conduct** -- `<https://sysproi/.github/CODE_OF_CONDUCT.rst>`_
+- **monorepository project template** -- `<https://sysproi/.github/mpt>`_
+- **governance** -- `<https://sysproi/.github/GOVERNANCE.rst>`_
+- **governance data** -- `<https://sysproi/.github/governances>`_
