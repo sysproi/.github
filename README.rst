@@ -12,6 +12,6 @@ It includes:
 Links
 -----
 
-- **profile** -- `click here <https://sysproi/.github/profile>`
-- **Code of Conduct** -- `click here <https://sysproi/.github/CODE_OF_CONDUCT.rst>`
-- **monorepository project template** -- `click here <https://sysproi/.github/mpt>`
+- **profile** -- `click here <https://sysproi/.github/profile>`_
+- **Code of Conduct** -- `click here <https://sysproi/.github/CODE_OF_CONDUCT.rst>`_
+- **monorepository project template** -- `click here <https://sysproi/.github/mpt>`_
