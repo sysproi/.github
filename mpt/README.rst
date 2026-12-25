@@ -7,6 +7,6 @@ This directory and its subdirectories contain source code for <project>.
 it under the terms of the license agreement found in LICENSE.
 
 Please see the documentation provided in particular
-`CODE_OF_CONDUCT.rst <./CODE_OF_CONDUCT.rst>`_,
-`GOVERNANCE.rst <./GOVERNANCE.rst>`_ for contributing to
+`CODE_OF_CONDUCT.rst </sysproi/.github/blob/master/CODE_OF_CONDUCT.rst>`_,
+`GOVERNANCE.rst </sysproi/.github/blob/master/GOVERNANCE.rst>`_ for contributing to
 this project.

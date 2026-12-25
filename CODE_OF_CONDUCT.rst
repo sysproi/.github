@@ -26,7 +26,7 @@ adhere to the following common values as our code of conduct.
 About the group declarations, voting thresholds and composition
 required for each level of disposal, judgment logic and
 authority hierarchy for power escalation/demotion and others about
-**governance**, see `GOVERNANCE.rst <./GOVERNANCE.rst>`_.
+**governance**, see |gov|.
 
 Restricted behaviour
 --------------------
@@ -50,7 +50,7 @@ but they should be **restricted**.
 
 Restricted behaviours are generally addressed through **routine**
 or **moderate** handling. Repeated or intentional violations may be
-escalated. See `GOVERNANCE.rst <./GOVERNANCE.rst>`_ for the grading
+escalated. See |gov| for the grading
 of disposal.
 
 Harmful Behaviour
@@ -95,8 +95,7 @@ conflicts may **still** arise. Not all conflicts involve violations
 of this code of conduct. This code aims to reinforce encouraged
 behavior and norms that help prevent conflicts and minimize harm.
 
-About the declaration of reportee and VI, see
-`GOVERNANCE.rst <./GOVERNANCE.rst>`_.
+About the declaration of reportee and VI, see gov_.
 
 How to report
 ~~~~~~~~~~~~~
@@ -145,8 +144,7 @@ The end-to-end flow of a report is fixed as follows:
    forged hash.
 5. **Vote** -- Once verified, the VI opens the vote on the GitHub Project.
    The result is tallied as "assent : veto : abstain" and the passing
-   threshold follows the graded disposal defined in
-   `GOVERNANCE.rst <./GOVERNANCE.rst>`_.
+   threshold follows the graded disposal defined in |gov|.
 6. **Archive** -- The result is written to
    ``governances/changes/<hash>.rst`` and made public, regardless of
    whether the motion passed.
@@ -158,8 +156,7 @@ Reporting abuse of authority
 
 Reports concerning **abuse of authority** are handled as a **severe**
 disposal. To preserve fairness, in the dual-signature step the signatories
-**MUST NOT** include either the reporter or the reported party.
-See `GOVERNANCE.rst <./GOVERNANCE.rst>`_.
+**MUST NOT** include either the reporter or the reported party. See |gov|.
 
 Handling and remediation
 ------------------------
@@ -190,8 +187,7 @@ pending the involvement of multiple parties, and arbitration opinions
 carry no binding force.
 
 Every action, whether successful or not, MUST be archived with a
-signature under ``governances/changes/`` and made public. See
-`GOVERNANCE.rst <./GOVERNANCE.rst>`_.
+signature under ``governances/changes/`` and made public. See |gov|.
 
 Ranges
 ------
@@ -202,3 +198,5 @@ public or other settings. Representative behaviors of the community
 include but are **not limited** to: using official email addresses;
 publishing content through official social media accounts; attending
 online or offline events as a designated representative.
+
+.. |gov|: `GOVERNANCE.rst <https://github.com/sysproi/.github/blob/master/GOVERNANCE.rst>`_

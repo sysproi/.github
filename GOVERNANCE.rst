@@ -161,3 +161,5 @@ Transparency and archiving
 Every action -- whether successful or not -- MUST be archived with a
 signature under ``governances/`` (results under
 ``governances/changes/``) and made public.
+
+.. |CoC| `Code of Conduct <https://github.com/sysproi/.github/blob/master/CODE_OF_CONDUCT.rst>`_
